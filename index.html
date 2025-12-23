@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>時空偵探 - 康軒八上英文文法全冊</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 遊戲畫面容器 -->
+    <div class="game-container">
+        <!-- 遊戲標題 -->
+        <div class="game-header">
+            <div class="title-section">
+                <h1>時空偵探任務</h1>
+                <p class="subtitle">全冊文法大師之路</p>
+            </div>
+            <div class="stats-section">
+                <div class="stat-item">
+                    <span class="stat-label">等級</span>
+                    <span class="stat-value" id="player-level">1</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">經驗值</span>
+                    <div class="xp-bar">
+                        <div class="xp-fill" id="xp-fill"></div>
+                        <span class="xp-text" id="xp-text">0/100</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">連續正確</span>
+                    <span class="stat-value" id="streak">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 主要遊戲區域 -->
+        <div class="game-main">
+            <!-- 任務說明 -->
+            <div class="mission-panel" id="mission-panel">
+                <div class="mission-header">
+                    <h2>當前任務</h2>
+                    <div class="mission-type" id="mission-type">一般練習</div>
+                </div>
+                <div class="mission-content" id="mission-content">
+                    <p>使用過去進行式 (was/were + V-ing) 完成句子</p>
+                </div>
+            </div>
+
+            <!-- 題目顯示區 -->
+            <div class="question-panel" id="question-panel">
+                <div class="question-text" id="question-text">
+                    範例題目載入中...
+                </div>
+                <div class="question-options" id="question-options">
+                    <!-- 選項會動態生成 -->
+                </div>
+            </div>
+
+            <!-- 答案反饋 -->
+            <div class="feedback-panel" id="feedback-panel" style="display: none;">
+                <div class="feedback-content">
+                    <div class="feedback-icon" id="feedback-icon">✓</div>
+                    <div class="feedback-text" id="feedback-text">正確！</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 控制面板 -->
+        <div class="control-panel">
+            <button class="control-btn" id="hint-btn">提示</button>
+            <button class="control-btn primary" id="submit-btn">確認答案</button>
+            <button class="control-btn" id="next-btn" style="display: none;">下一題</button>
+        </div>
+
+        <!-- 複習提醒 -->
+        <div class="review-notifications" id="review-notifications">
+            <!-- 複習提醒會動態生成 -->
+        </div>
+    </div>
+
+    <!-- 音效系統已使用 Web Audio API 合成 -->
+
+    <script src="game.js"></script>
+</body>
+</html>
